@@ -1,0 +1,42 @@
+h1 {
+    line-height: 40px;
+    
+}
+hr.LineBreak1 {
+    background-color:white;
+    height: 5px;
+
+}
+h2 {
+    line-height: 40px;
+}
+h3 {
+    line-height: 40px;
+}
+p {
+    line-height: 30px;
+}
+body {
+    margin-left: 40px; margin-right: 40px;
+    background-color: black; color:white;
+    text-align: center;
+    font-family: 'Press Start 2P', sans-serif;
+}
+div.TextboxOne {
+    border-style: solid;
+    border-color: white;
+    border-width: 10px;
+    margin-left:20px; margin-right:0px; margin-bottom: 20px;
+    line-height:20px
+}
+img.placeholder {
+  float:left;
+  width:200px;
+  margin-right: 20px;
+}
+p.Textbox {
+    text-align: left;
+    margin-top: 20px; margin-left: 30px; margin-right: 30px;
+    font-size:larger;
+    vertical-align: middle;
+}
